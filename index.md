@@ -1,6 +1,3 @@
----
-null
----
 
 [read the language slop archive](langsloparchive.html)
 [read the translated language slop archive (OUTDATED)](translatedlangsloparchive.html)
