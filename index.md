@@ -1,6 +1,9 @@
+---
+layout: null
+---
 
 ![Alt text](/assets/images/gibby.png)
-{: width="400px" }
+{: width="300px" }
 
 [read the language slop archive](langsloparchive.html)
 [read the translated language slop archive (OUTDATED)](translatedlangsloparchive.html)
